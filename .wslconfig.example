@@ -1,0 +1,9 @@
+# Copy this file to %UserProfile%\.wslconfig on Windows, then run:
+#   wsl --shutdown
+# Do not place the active file inside this repository; WSL reads it from the
+# Windows user profile before a distro starts.
+[wsl2]
+# Keep sufficient RAM for Windows while allowing Demucs to process segments.
+memory=10GB
+swap=4GB
+

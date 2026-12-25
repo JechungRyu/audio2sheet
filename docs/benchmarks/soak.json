@@ -1,0 +1,362 @@
+{
+  "elapsed_seconds": 336.2,
+  "submitted": 5,
+  "succeeded": 5,
+  "jobs": [
+    {
+      "file": "1-full.mp3",
+      "status": "succeeded",
+      "error": null,
+      "stages": [
+        {
+          "stage": "audio_prep",
+          "status": "done",
+          "peak_rss_bytes": 67612672,
+          "peak_gpu_memory_mib": 875,
+          "elapsed_seconds": 0.518,
+          "cache_hit": false
+        },
+        {
+          "stage": "separate",
+          "status": "done",
+          "peak_rss_bytes": 3097796608,
+          "peak_gpu_memory_mib": 1775,
+          "elapsed_seconds": 27.689,
+          "cache_hit": false
+        },
+        {
+          "stage": "transcribe",
+          "status": "done",
+          "peak_rss_bytes": 2484310016,
+          "peak_gpu_memory_mib": 1263,
+          "elapsed_seconds": 44.424,
+          "cache_hit": false
+        },
+        {
+          "stage": "tempo",
+          "status": "done",
+          "peak_rss_bytes": 695652352,
+          "peak_gpu_memory_mib": 817,
+          "elapsed_seconds": 8.484,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 49258496,
+          "peak_gpu_memory_mib": 826,
+          "elapsed_seconds": 0.495,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 50163712,
+          "peak_gpu_memory_mib": 826,
+          "elapsed_seconds": 0.492,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 47706112,
+          "peak_gpu_memory_mib": 826,
+          "elapsed_seconds": 0.496,
+          "cache_hit": false
+        },
+        {
+          "stage": "export",
+          "status": "done",
+          "peak_rss_bytes": 135901184,
+          "peak_gpu_memory_mib": 965,
+          "elapsed_seconds": 8.143,
+          "cache_hit": false
+        }
+      ]
+    },
+    {
+      "file": "2-part.wav",
+      "status": "succeeded",
+      "error": null,
+      "stages": [
+        {
+          "stage": "audio_prep",
+          "status": "done",
+          "peak_rss_bytes": 2850816,
+          "peak_gpu_memory_mib": 915,
+          "elapsed_seconds": 0.28,
+          "cache_hit": false
+        },
+        {
+          "stage": "separate",
+          "status": "done",
+          "peak_rss_bytes": 2144296960,
+          "peak_gpu_memory_mib": 1663,
+          "elapsed_seconds": 10.88,
+          "cache_hit": false
+        },
+        {
+          "stage": "transcribe",
+          "status": "done",
+          "peak_rss_bytes": 2309210112,
+          "peak_gpu_memory_mib": 1296,
+          "elapsed_seconds": 35.079,
+          "cache_hit": false
+        },
+        {
+          "stage": "tempo",
+          "status": "done",
+          "peak_rss_bytes": 384286720,
+          "peak_gpu_memory_mib": 803,
+          "elapsed_seconds": 5.508,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 2879488,
+          "peak_gpu_memory_mib": 736,
+          "elapsed_seconds": 0.287,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 2584576,
+          "peak_gpu_memory_mib": 736,
+          "elapsed_seconds": 0.279,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 3014656,
+          "peak_gpu_memory_mib": 734,
+          "elapsed_seconds": 0.285,
+          "cache_hit": false
+        },
+        {
+          "stage": "export",
+          "status": "done",
+          "peak_rss_bytes": 90861568,
+          "peak_gpu_memory_mib": 734,
+          "elapsed_seconds": 1.986,
+          "cache_hit": false
+        }
+      ]
+    },
+    {
+      "file": "3-part.flac",
+      "status": "succeeded",
+      "error": null,
+      "stages": [
+        {
+          "stage": "audio_prep",
+          "status": "done",
+          "peak_rss_bytes": 3268608,
+          "peak_gpu_memory_mib": 734,
+          "elapsed_seconds": 0.29,
+          "cache_hit": false
+        },
+        {
+          "stage": "separate",
+          "status": "done",
+          "peak_rss_bytes": 2250145792,
+          "peak_gpu_memory_mib": 1645,
+          "elapsed_seconds": 13.252,
+          "cache_hit": false
+        },
+        {
+          "stage": "transcribe",
+          "status": "done",
+          "peak_rss_bytes": 2458419200,
+          "peak_gpu_memory_mib": 1190,
+          "elapsed_seconds": 37.152,
+          "cache_hit": false
+        },
+        {
+          "stage": "tempo",
+          "status": "done",
+          "peak_rss_bytes": 473567232,
+          "peak_gpu_memory_mib": 730,
+          "elapsed_seconds": 5.777,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 3493888,
+          "peak_gpu_memory_mib": 730,
+          "elapsed_seconds": 0.34,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 45887488,
+          "peak_gpu_memory_mib": 730,
+          "elapsed_seconds": 0.481,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 3260416,
+          "peak_gpu_memory_mib": 730,
+          "elapsed_seconds": 0.329,
+          "cache_hit": false
+        },
+        {
+          "stage": "export",
+          "status": "done",
+          "peak_rss_bytes": 103235584,
+          "peak_gpu_memory_mib": 730,
+          "elapsed_seconds": 3.093,
+          "cache_hit": false
+        }
+      ]
+    },
+    {
+      "file": "4-part.m4a",
+      "status": "succeeded",
+      "error": null,
+      "stages": [
+        {
+          "stage": "audio_prep",
+          "status": "done",
+          "peak_rss_bytes": 5677056,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.278,
+          "cache_hit": false
+        },
+        {
+          "stage": "separate",
+          "status": "done",
+          "peak_rss_bytes": 2389688320,
+          "peak_gpu_memory_mib": 1639,
+          "elapsed_seconds": 12.359,
+          "cache_hit": false
+        },
+        {
+          "stage": "transcribe",
+          "status": "done",
+          "peak_rss_bytes": 2387046400,
+          "peak_gpu_memory_mib": 1185,
+          "elapsed_seconds": 37.308,
+          "cache_hit": false
+        },
+        {
+          "stage": "tempo",
+          "status": "done",
+          "peak_rss_bytes": 436563968,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 5.851,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 3190784,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.298,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 45412352,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.485,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 2105344,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.284,
+          "cache_hit": false
+        },
+        {
+          "stage": "export",
+          "status": "done",
+          "peak_rss_bytes": 101453824,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 3.545,
+          "cache_hit": false
+        }
+      ]
+    },
+    {
+      "file": "5-part.ogg",
+      "status": "succeeded",
+      "error": null,
+      "stages": [
+        {
+          "stage": "audio_prep",
+          "status": "done",
+          "peak_rss_bytes": 3067904,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.279,
+          "cache_hit": false
+        },
+        {
+          "stage": "separate",
+          "status": "done",
+          "peak_rss_bytes": 2359836672,
+          "peak_gpu_memory_mib": 1639,
+          "elapsed_seconds": 14.931,
+          "cache_hit": false
+        },
+        {
+          "stage": "transcribe",
+          "status": "done",
+          "peak_rss_bytes": 2448072704,
+          "peak_gpu_memory_mib": 1184,
+          "elapsed_seconds": 39.552,
+          "cache_hit": false
+        },
+        {
+          "stage": "tempo",
+          "status": "done",
+          "peak_rss_bytes": 504090624,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 6.551,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 46788608,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.507,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 46731264,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.495,
+          "cache_hit": false
+        },
+        {
+          "stage": "postprocess",
+          "status": "done",
+          "peak_rss_bytes": 45244416,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 0.506,
+          "cache_hit": false
+        },
+        {
+          "stage": "export",
+          "status": "done",
+          "peak_rss_bytes": 108482560,
+          "peak_gpu_memory_mib": 728,
+          "elapsed_seconds": 4.167,
+          "cache_hit": false
+        }
+      ]
+    }
+  ]
+}

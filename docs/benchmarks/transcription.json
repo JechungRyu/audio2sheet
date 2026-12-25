@@ -1,0 +1,221 @@
+{
+  "created": "2026-12-25T15:09:54",
+  "device_requested": "cuda",
+  "offset_seconds": 60.0,
+  "quiet_velocity": 40,
+  "results": [
+    {
+      "case": "synth_piano_30s",
+      "stem": "piano",
+      "duration_seconds": 31.0,
+      "engine": "basic_pitch",
+      "version": "0.4.0",
+      "status": "ok",
+      "device_used": "cuda",
+      "fallback": null,
+      "exit_code": 0,
+      "elapsed_seconds": 16.231,
+      "peak_rss_bytes": 1794641920,
+      "baseline_gpu_memory_mib": 822,
+      "peak_gpu_memory_mib": 1274,
+      "notes": 108,
+      "octave_outlier_ratio": 0.1667,
+      "ghost_suspect_ratio": 0.0,
+      "onset_precision": 0.8333,
+      "onset_recall": 1.0,
+      "onset_f1": 0.9091
+    },
+    {
+      "case": "synth_piano_30s",
+      "stem": "piano",
+      "duration_seconds": 31.0,
+      "engine": "transkun",
+      "status": "unavailable",
+      "reason": "transkun executable is not installed"
+    },
+    {
+      "case": "synth_piano_30s",
+      "stem": "piano",
+      "duration_seconds": 31.0,
+      "engine": "muscriptor",
+      "status": "unavailable",
+      "reason": "muscriptor executable is not installed"
+    },
+    {
+      "case": "synth_piano_30s",
+      "stem": "piano",
+      "duration_seconds": 31.0,
+      "engine": "yourmt3",
+      "status": "unavailable",
+      "reason": "YourMT3+ adapter is benchmark-only and not configured"
+    },
+    {
+      "case": "bass_stem_30s",
+      "stem": "bass",
+      "duration_seconds": 30.0,
+      "engine": "basic_pitch",
+      "version": "0.4.0",
+      "status": "ok",
+      "device_used": "cuda",
+      "fallback": null,
+      "exit_code": 0,
+      "elapsed_seconds": 10.821,
+      "peak_rss_bytes": 1701634048,
+      "baseline_gpu_memory_mib": 816,
+      "peak_gpu_memory_mib": 1237,
+      "notes": 56,
+      "octave_outlier_ratio": 0.2143,
+      "ghost_suspect_ratio": 0.0357
+    },
+    {
+      "case": "bass_stem_30s",
+      "stem": "bass",
+      "duration_seconds": 30.0,
+      "engine": "transkun",
+      "status": "unavailable",
+      "reason": "transkun executable is not installed"
+    },
+    {
+      "case": "bass_stem_30s",
+      "stem": "bass",
+      "duration_seconds": 30.0,
+      "engine": "muscriptor",
+      "status": "unavailable",
+      "reason": "muscriptor executable is not installed"
+    },
+    {
+      "case": "bass_stem_30s",
+      "stem": "bass",
+      "duration_seconds": 30.0,
+      "engine": "yourmt3",
+      "status": "unavailable",
+      "reason": "YourMT3+ adapter is benchmark-only and not configured"
+    },
+    {
+      "case": "other_stem_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "basic_pitch",
+      "version": "0.4.0",
+      "status": "ok",
+      "device_used": "cuda",
+      "fallback": null,
+      "exit_code": 0,
+      "elapsed_seconds": 11.403,
+      "peak_rss_bytes": 1701376000,
+      "baseline_gpu_memory_mib": 739,
+      "peak_gpu_memory_mib": 1163,
+      "notes": 365,
+      "octave_outlier_ratio": 0.3973,
+      "ghost_suspect_ratio": 0.0247
+    },
+    {
+      "case": "other_stem_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "transkun",
+      "status": "unavailable",
+      "reason": "transkun executable is not installed"
+    },
+    {
+      "case": "other_stem_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "muscriptor",
+      "status": "unavailable",
+      "reason": "muscriptor executable is not installed"
+    },
+    {
+      "case": "other_stem_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "yourmt3",
+      "status": "unavailable",
+      "reason": "YourMT3+ adapter is benchmark-only and not configured"
+    },
+    {
+      "case": "mix_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "basic_pitch",
+      "version": "0.4.0",
+      "status": "ok",
+      "device_used": "cuda",
+      "fallback": null,
+      "exit_code": 0,
+      "elapsed_seconds": 10.853,
+      "peak_rss_bytes": 1808879616,
+      "baseline_gpu_memory_mib": 707,
+      "peak_gpu_memory_mib": 1252,
+      "notes": 265,
+      "octave_outlier_ratio": 0.3698,
+      "ghost_suspect_ratio": 0.0528
+    },
+    {
+      "case": "mix_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "transkun",
+      "status": "unavailable",
+      "reason": "transkun executable is not installed"
+    },
+    {
+      "case": "mix_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "muscriptor",
+      "status": "unavailable",
+      "reason": "muscriptor executable is not installed"
+    },
+    {
+      "case": "mix_30s",
+      "stem": "other",
+      "duration_seconds": 30.0,
+      "engine": "yourmt3",
+      "status": "unavailable",
+      "reason": "YourMT3+ adapter is benchmark-only and not configured"
+    },
+    {
+      "case": "band_mix_60s",
+      "stem": "other",
+      "duration_seconds": 60.0,
+      "engine": "basic_pitch",
+      "version": "0.4.0",
+      "status": "ok",
+      "device_used": "cuda",
+      "fallback": null,
+      "exit_code": 0,
+      "elapsed_seconds": 11.232,
+      "peak_rss_bytes": 1740349440,
+      "baseline_gpu_memory_mib": 788,
+      "peak_gpu_memory_mib": 1193,
+      "notes": 597,
+      "octave_outlier_ratio": 0.3652,
+      "ghost_suspect_ratio": 0.0335
+    },
+    {
+      "case": "band_mix_60s",
+      "stem": "other",
+      "duration_seconds": 60.0,
+      "engine": "transkun",
+      "status": "unavailable",
+      "reason": "transkun executable is not installed"
+    },
+    {
+      "case": "band_mix_60s",
+      "stem": "other",
+      "duration_seconds": 60.0,
+      "engine": "muscriptor",
+      "status": "unavailable",
+      "reason": "muscriptor executable is not installed"
+    },
+    {
+      "case": "band_mix_60s",
+      "stem": "other",
+      "duration_seconds": 60.0,
+      "engine": "yourmt3",
+      "status": "unavailable",
+      "reason": "YourMT3+ adapter is benchmark-only and not configured"
+    }
+  ]
+}
